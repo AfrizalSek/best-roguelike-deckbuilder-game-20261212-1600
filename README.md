@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/AfrizalSek/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)
 ![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/AfrizalSek/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)
 
-Bounty: https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600
+Bounty: [best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
 
 A roguelike deckbuilder on the Great Post Road (Jalan Raya Pos). You are the
 postal courier carrying 40 letters from Anyer to Panarukan: build your mail
