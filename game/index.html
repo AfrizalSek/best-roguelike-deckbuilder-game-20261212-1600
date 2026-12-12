@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#2b1d12">
+<title>JURU POS — Jalan Raya Pos · Roguelike Deckbuilder 3D</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: radial-gradient(120% 90% at 50% 30%, #4a3421 0%, #2b1d12 55%, #170d05 100%);
+  }
+  canvas { display: block; touch-action: none; }
+  #status { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="status" role="status">JURU POS — roguelike deckbuilder jalan raya pos. Klik kartu atau tekan 1-5, Space mengakhiri giliran.</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
