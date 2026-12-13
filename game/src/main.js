@@ -194,18 +194,18 @@ function stageShot(n) {
     const c = startCombat(run, 'tempur');
     c.enemies = [spawnEnemy('penjaga'), spawnEnemy('bandit')];
     c.enemies[0].hp = 31; c.enemies[0].mark = 2; c.enemies[0].intent = { k: 'atk', n: 12 };
-    c.enemies[1].hp = 38; c.enemies[1].intent = { k: 'buff', n: 2 };
-    c.turn = 3; c.energy = 3; c.block = 9; c.playedThisTurn = 2;
+    c.enemies[1].hp = 38; c.enemies[1].intent = { k: 'atk', n: 5, hits: 2 };
+    c.turn = 3; c.energy = 2; c.block = 9; c.playedThisTurn = 3; c.comboFired = true;
     c.hand = [{ id: 'berantai', up: true }, { id: 'suratkilat', up: false }, { id: 'gempuran', up: false }, { id: 'benteng', up: false }, { id: 'parang', up: false }];
     c.drawPile = run.deck.slice(0, 6); c.discard = run.deck.slice(6, 9);
     c.floaters = [{ target: c.enemies[0], text: '18!', kind: 'dmg', dx: 74, dy: 8 }];
-    c.log = ['Tercap! Serangan berikutnya +50%.'];
+    c.log = ['RANTAI POS! Ambil 1 kartu.'];
     ui.hover = 0;
-    view.px = view.W * 0.36; view.py = view.H * 0.72; // pointer pose: hovered card tilts toward it
+    view.px = view.W * 0.34; view.py = view.H * 0.72; // pointer pose: hovered card tilts toward it
     // a letter mid-flight to the marked guard, courier just lunged
     view.flight = {
       copy: { id: 'karung', up: false },
-      x0: view.W * 0.45, y0: view.H * 0.74, x1: view.W * 0.555, y1: view.H * 0.42,
+      x0: view.W * 0.44, y0: view.H * 0.74, x1: view.W * 0.645, y1: view.H * 0.40,
       t0: view.t - 0.09, dur: 0.38,
     };
     view.lungeAt = view.t - 0.2;
